@@ -1,0 +1,28 @@
+Copyright (c) 2026 Raido Dex (https://raidodex.vercel.app). All Rights Reserved.
+
+PROPRIETARY BRAND & VISUAL ASSET NOTICE
+
+Unless explicitly stated otherwise in an individual software repository under
+the Raido Dex GitHub organization (such as OmenDeck, StreamLite, or BitLens),
+all brand assets and studio materials in this repository are proprietary and
+protected by copyright:
+
+1. Reserved Brand & Visual Assets ("All Rights Reserved"):
+   - The "Raido Dex" name, wordmark, "R" geometric emblem, and studio mascots
+   - All custom SVG banners, animated hardware teardown illustrations, badges,
+     and stickers under `assets/`
+   - Product showcase renders, screenshots, README layout, studio prose, and
+     associated design systems (`raidodex.vercel.app` visual design and 3D CAD
+     teardown geometry)
+
+   You may NOT copy, re-host, trace, modify, redistribute, or use these brand
+   assets, logos, mascots, or visual designs to represent another project,
+   product, organization, or website without prior written permission from
+   Raido Dex (raido.dex@gmail.com).
+
+2. Open-Source Software Repositories (Separate Licenses):
+   - Software source code in dedicated product repositories (OmenDeck,
+     StreamLite, BitLens) is licensed under the MIT License specified inside
+     each respective repository. Those MIT licenses apply strictly to the
+     applicable software source code and do not grant trademark rights or
+     ownership of Raido Dex brand assets or studio identity.

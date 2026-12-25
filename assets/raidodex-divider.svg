@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 22" width="1200" height="22" aria-hidden="true">
+  <metadata>Copyright (c) 2026 Raido Dex (https://raidodex.vercel.app). All Rights Reserved. Proprietary Studio Brand Asset.</metadata>
+  <defs>
+    <linearGradient id="div-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#702eff" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#702eff" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#e2bc6a" stop-opacity="0.78"/>
+      <stop offset="82%" stop-color="#702eff" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#702eff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="div-pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bca4ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#bca4ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#bca4ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="div-clip">
+      <rect x="40" y="9" width="1120" height="4"/>
+    </clipPath>
+    <style>
+      @keyframes scanLine {
+        0% { transform: translateX(-180px); opacity: 0; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.9; }
+        100% { transform: translateX(1180px); opacity: 0; }
+      }
+      .div-sig { animation: scanLine 6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <line x1="24" y1="11" x2="1176" y2="11" stroke="url(#div-line)" stroke-width="1.3"/>
+  <g clip-path="url(#div-clip)">
+    <rect class="div-sig" x="40" y="10" width="140" height="2" fill="url(#div-pulse)"/>
+  </g>
+  <circle cx="574" cy="11" r="2.2" fill="#0d0a18" stroke="#e2bc6a" stroke-width="1.2"/>
+  <circle cx="626" cy="11" r="2.2" fill="#0d0a18" stroke="#e2bc6a" stroke-width="1.2"/>
+  <polygon points="600,5 606,11 600,17 594,11" fill="#0a0814" stroke="#bca4ff" stroke-width="1.4"/>
+  <circle cx="600" cy="11" r="1.6" fill="#e2bc6a"/>
+  <g data-r-engrave="1" transform="translate(593, 7.2) scale(0.0095)" opacity="0.55">
+    <path d="M1351.5,776.0 L1048.5,776.0 L551.0,296.5 L599.5,295.0 L759.5,449.0 L1132.5,448.0 C1139.7,446.7 1161.7,444.2 1175.5,440.0 C1189.3,435.8 1203.2,430.4 1215.5,423.0 C1227.8,415.6 1240.6,404.6 1249.0,395.5 C1257.4,386.4 1261.7,378.8 1266.0,368.5 C1270.3,358.2 1273.5,343.0 1275.0,333.5 C1276.5,324.0 1275.7,318.7 1275.0,311.5 C1274.3,304.3 1274.3,299.5 1271.0,290.5 C1267.7,281.5 1262.2,267.6 1255.0,257.5 C1247.8,247.4 1239.8,238.4 1227.5,230.0 C1215.2,221.6 1198.2,212.5 1181.5,207.0 C1164.8,201.5 1136.5,198.7 1127.5,197.0 L520.5,197.0 L317.0,0.5 L1129.5,0.0 C1138.8,1.2 1165.5,2.8 1185.5,7.0 C1205.5,11.2 1230.3,18.2 1249.5,25.0 C1268.7,31.8 1285.8,40.3 1300.5,48.0 C1315.2,55.7 1325.0,62.0 1337.5,71.0 C1350.0,80.0 1363.8,90.9 1375.5,102.0 C1387.2,113.1 1398.4,125.4 1408.0,137.5 C1417.6,149.6 1425.3,161.0 1433.0,174.5 C1440.7,188.0 1448.5,204.3 1454.0,218.5 C1459.5,232.7 1463.0,245.5 1466.0,259.5 C1469.0,273.5 1471.2,286.7 1472.0,302.5 C1472.8,318.3 1472.5,338.5 1471.0,354.5 C1469.5,370.5 1467.0,383.7 1463.0,398.5 C1459.0,413.3 1453.5,429.2 1447.0,443.5 C1440.5,457.8 1432.3,472.0 1424.0,484.5 C1415.7,497.0 1407.1,507.6 1397.0,518.5 C1386.9,529.4 1375.6,540.2 1363.5,550.0 C1351.4,559.8 1337.7,569.2 1324.5,577.0 C1311.3,584.8 1298.2,591.2 1284.5,597.0 C1270.8,602.8 1257.9,607.6 1242.5,612.0 C1227.1,616.4 1200.4,621.6 1192.0,623.5 Z" fill="#bca4ff"/>
+    <path d="M965.5,776.0 L780.5,776.0 L514.5,527.0 L267.5,776.0 L0.0,775.5 L470.5,294.0 Z" fill="#bca4ff"/>
+  </g>
+</svg>
