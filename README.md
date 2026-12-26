@@ -80,12 +80,12 @@ We believe good engineering isn't about adding more. It's about making better us
   <tr>
     <td width="54%" valign="middle">
       <a href="https://github.com/raidodex/OmenDeck">
-        <img src="assets/thumb-omendeck.png" alt="OmenDeck overview dashboard showing battery, CPU silicon power, D3cold guard, and thermal controls" width="100%">
+        <img src="assets/thumb-omendeck.png" alt="OmenDeck overview dashboard showing battery, CPU silicon power, 3-bus D3 guard, and thermal controls" width="100%">
       </a>
     </td>
     <td width="46%" valign="middle">
       <h3>OmenDeck</h3>
-      <p>Windows hardware monitoring and power management for HP OMEN, Victus and consumer laptops in 402 KB with zero kernel drivers.</p>
+      <p>Windows hardware monitoring and power management for HP OMEN, Victus and consumer laptops in 409.5 KB (v1.4.0) with zero kernel drivers.</p>
       <p><img src="assets/tags-omendeck.svg" alt="Hardware, Power Management, Windows" height="24"></p>
       <p>
         <a href="https://github.com/raidodex/OmenDeck"><img src="assets/btn-omendeck-repo.svg" alt="OmenDeck Repository" height="32"></a>
@@ -101,7 +101,7 @@ We believe good engineering isn't about adding more. It's about making better us
     </td>
     <td width="46%" valign="middle">
       <h3>StreamLite</h3>
-      <p>A 314.5 KB Windows streaming and media playback shell that keeps one engine alive at a time, blocks ads before playback and locks to your iGPU.</p>
+      <p>A 343.0 KB (v1.2.0) Windows streaming and media playback shell that keeps one engine alive at a time, blocks ads before playback and locks to your iGPU.</p>
       <p><img src="assets/tags-streamlite.svg" alt="Media, Windows, Performance" height="24"></p>
       <p>
         <a href="https://github.com/raidodex/StreamLite"><img src="assets/btn-streamlite-repo.svg" alt="StreamLite Repository" height="32"></a>
