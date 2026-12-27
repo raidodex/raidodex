@@ -96,12 +96,12 @@ We believe good engineering isn't about adding more. It's about making better us
   <tr>
     <td width="54%" valign="middle">
       <a href="https://github.com/raidodex/StreamLite">
-        <img src="assets/thumb-streamlite.png" alt="StreamLite home launchpad showing ultra-low-wattage cinema and PlayReady SL3000 engine launcher" width="100%">
+        <img src="assets/thumb-streamlite.png" alt="StreamLite home launchpad showing WebView2, optional mpv, and docked Edge launcher cards" width="100%">
       </a>
     </td>
     <td width="46%" valign="middle">
       <h3>StreamLite</h3>
-      <p>A 343.0 KB (v1.2.0) Windows streaming and media playback shell that keeps one engine alive at a time, blocks ads before playback and locks to your iGPU.</p>
+      <p>A 354.5 KB (v1.2.2) Windows streaming and media playback shell that keeps one engine alive at a time, applies best-effort ad filtering and routes to your iGPU.</p>
       <p><img src="assets/tags-streamlite.svg" alt="Media, Windows, Performance" height="24"></p>
       <p>
         <a href="https://github.com/raidodex/StreamLite"><img src="assets/btn-streamlite-repo.svg" alt="StreamLite Repository" height="32"></a>
