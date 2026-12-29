@@ -85,7 +85,7 @@ We believe good engineering isn't about adding more. It's about making better us
     </td>
     <td width="46%" valign="middle">
       <h3>OmenDeck</h3>
-      <p>Windows hardware monitoring and power management for HP OMEN, Victus and consumer laptops in 429.0 KB (v1.4.2) with zero kernel drivers.</p>
+      <p>Windows hardware monitoring and power management for HP OMEN, Victus and consumer laptops in 430.0 KB (v1.4.3) with zero kernel drivers.</p>
       <p><img src="assets/tags-omendeck.svg" alt="Hardware, Power Management, Windows" height="24"></p>
       <p>
         <a href="https://github.com/raidodex/OmenDeck"><img src="assets/btn-omendeck-repo.svg" alt="OmenDeck Repository" height="32"></a>
@@ -101,7 +101,7 @@ We believe good engineering isn't about adding more. It's about making better us
     </td>
     <td width="46%" valign="middle">
       <h3>StreamLite</h3>
-      <p>A 354.5 KB (v1.2.2) Windows streaming and media playback shell that keeps one engine alive at a time, applies best-effort ad filtering and routes to your iGPU.</p>
+      <p>A 356.0 KB (v1.2.3) Windows streaming and media playback shell that keeps one engine alive at a time, applies best-effort ad filtering and routes to your iGPU.</p>
       <p><img src="assets/tags-streamlite.svg" alt="Media, Windows, Performance" height="24"></p>
       <p>
         <a href="https://github.com/raidodex/StreamLite"><img src="assets/btn-streamlite-repo.svg" alt="StreamLite Repository" height="32"></a>
