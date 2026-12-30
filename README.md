@@ -101,9 +101,10 @@ We believe good engineering isn't about adding more. It's about making better us
     </td>
     <td width="46%" valign="middle">
       <h3>StreamLite</h3>
-      <p>A 356.0 KB (v1.2.3) Windows streaming and media playback shell that keeps one engine alive at a time, applies best-effort ad filtering and routes to your iGPU.</p>
+      <p>A lightweight Windows application for navigating and organizing access to streaming websites, keeping one engine alive at a time with best-effort ad filtering and iGPU routing. Available on the <a href="https://apps.microsoft.com/detail/9PLT2DMBKMH5">Microsoft Store</a> (portable <code>v1.2.3</code>, 356.0 KB).</p>
       <p><img src="assets/tags-streamlite.svg" alt="Media, Windows, Performance" height="24"></p>
       <p>
+        <a href="https://apps.microsoft.com/detail/9PLT2DMBKMH5"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get StreamLite from Microsoft Store" height="32"></a>
         <a href="https://github.com/raidodex/StreamLite"><img src="assets/btn-streamlite-repo.svg" alt="StreamLite Repository" height="32"></a>
         <a href="https://getstreamlite.vercel.app"><img src="assets/btn-streamlite-site.svg" alt="StreamLite Website" height="32"></a>
       </p>
